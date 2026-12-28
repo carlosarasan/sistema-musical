@@ -1,0 +1,4 @@
+audios/*
+!audios/.gitkeep
+__pycache__/
+.venv/

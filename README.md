@@ -38,7 +38,7 @@ O projeto foi criado para resolver um problema real: permitir que diferentes int
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/sistema-musical.git
+git clone https://github.com/carlosarasan/sistema-musical.git
 ```
 
 Entre na pasta:
@@ -50,8 +50,10 @@ cd sistema-musical
 Instale as dependências:
 
 ```bash
-pip install flask flask-socketio simple-websocket
+pip install -r requirements.txt
 ```
+
+Coloque os seus áudios em `.mp3` na pasta `audios/`. As músicas não fazem parte do repositório. Depois, ajuste os nomes dos arquivos na lista `trackSelect`, em `templates/index.html`.
 
 Execute:
 
